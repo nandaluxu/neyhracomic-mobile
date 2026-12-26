@@ -32,8 +32,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
       if (mounted) {
         setState(() {
           _cacheSummaryText =
-              'Cache Gambar: ${formatBytes(s.imageCacheBytes.toInt())} (${s.imageCacheCount} file)
-'
+              'Cache Gambar: ${formatBytes(s.imageCacheBytes.toInt())} (${s.imageCacheCount} file)\n'
               'Offline Chapter: ${formatBytes(s.offlineBytes.toInt())} (${s.offlineChapterCount} chapter)';
         });
       }

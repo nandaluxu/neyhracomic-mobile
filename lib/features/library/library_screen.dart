@@ -143,8 +143,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> with SingleTicker
                   if (items.isEmpty) {
                     return const Center(
                       child: Text(
-                        'Belum ada chapter offline.
-Unduh dari halaman Detail Komik.',
+                        'Belum ada chapter offline.\nUnduh dari halaman Detail Komik.',
                         textAlign: TextAlign.center,
                         style: TextStyle(color: NeyhraColors.muted),
                       ),
