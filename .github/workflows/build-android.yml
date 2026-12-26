@@ -62,6 +62,7 @@ jobs:
       - name: Generate flutter_rust_bridge v2 bindings
         run: |
           flutter pub get
+          mkdir -p lib/src/rust
           flutter_rust_bridge_codegen generate
 
       - name: Compile Rust Core (.so) to android/app/src/main/jniLibs
